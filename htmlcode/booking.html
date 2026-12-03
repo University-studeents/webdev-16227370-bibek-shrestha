@@ -1,0 +1,644 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WellNest | Book an Activity</title>
+
+    <link rel="stylesheet" href="well.css">
+    <script src="well.js" defer></script>
+</head>
+
+<body>
+
+    <!-- 1. Top information bar -->
+
+    <div class="top-bar">
+        <span>A little support. A stronger community.</span>
+        <a href="contact.html">Need a hand? We're here to help</a>
+    </div>
+
+
+    <!-- 2. Navigation bar -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">♧ WellNest</a>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+            <a href="services.html">Our Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">Community News</a>
+            <a href="contact.html">Contact</a>
+
+        </nav>
+
+        <a href="events.html" class="btn">Find an activity</a>
+
+    </header>
+
+
+    <main class="container booking-page">
+
+        <!-- 3. Booking introduction -->
+
+        <p class="breadcrumb">
+            <a href="index.html">Home</a> /
+            <a href="events.html">Events</a> /
+            Book an activity
+        </p>
+
+        <h1 id="booking-title">Book your place</h1>
+
+        <p id="step-description" aria-live="polite">
+            Choose an activity that feels right for you.
+        </p>
+
+
+        <!-- 4. Booking progress indicator -->
+
+        <ol class="booking-progress">
+
+            <li class="progress-step active"
+                data-progress="1"
+                aria-current="step">
+
+                <span class="step-number">1</span>
+                <span>Choose activity</span>
+
+            </li>
+
+            <li class="progress-step" data-progress="2">
+
+                <span class="step-number">2</span>
+                <span>Your details</span>
+
+            </li>
+
+            <li class="progress-step" data-progress="3">
+
+                <span class="step-number">3</span>
+                <span>Review</span>
+
+            </li>
+
+            <li class="progress-step" data-progress="4">
+
+                <span class="step-number">4</span>
+                <span>Confirmation</span>
+
+            </li>
+
+        </ol>
+
+        <noscript>
+            Please enable JavaScript to use this demonstration
+            booking form.
+        </noscript>
+
+
+        <div class="booking-layout" id="booking-layout">
+
+            <div class="booking-main">
+
+
+                <!-- BOOKING STEP 1: Choose activity -->
+
+                <section class="booking-step" id="step-1">
+
+                    <h2>Choose your activity</h2>
+
+                    <p>
+                        All our featured community activities
+                        are free and welcoming to beginners.
+                    </p>
+
+                    <fieldset class="event-options">
+
+                        <legend>Select an activity</legend>
+
+
+                        <!-- Yoga option -->
+
+                        <label class="event-option selected">
+
+                            <input type="radio"
+                                   name="selected-event"
+                                   value="yoga"
+                                   checked>
+
+                            <span>
+
+                                <strong>Gentle community yoga</strong>
+
+                                <span class="event-meta">
+                                    Sat 12 June 2027 · 10:00–11:00
+                                </span>
+
+                                <span class="event-meta">
+                                    Riverside Community Centre
+                                </span>
+
+                                <span class="small-text">
+                                    Free · All levels welcome
+                                </span>
+
+                            </span>
+
+                        </label>
+
+
+                        <!-- Walking option -->
+
+                        <label class="event-option">
+
+                            <input type="radio"
+                                   name="selected-event"
+                                   value="walking">
+
+                            <span>
+
+                                <strong>Walk, talk &amp; connect</strong>
+
+                                <span class="event-meta">
+                                    Sun 13 June 2027 · 09:30–10:30
+                                </span>
+
+                                <span class="event-meta">
+                                    Willow Park, main entrance
+                                </span>
+
+                                <span class="small-text">
+                                    Free · All levels welcome
+                                </span>
+
+                            </span>
+
+                        </label>
+
+
+                        <!-- Family gardening option -->
+
+                        <label class="event-option">
+
+                            <input type="radio"
+                                   name="selected-event"
+                                   value="family">
+
+                            <span>
+
+                                <strong>Family grow-together day</strong>
+
+                                <span class="event-meta">
+                                    Sat 19 June 2027 · 11:00–12:30
+                                </span>
+
+                                <span class="event-meta">
+                                    The Community Garden
+                                </span>
+
+                                <span class="small-text">
+                                    Free · All levels welcome
+                                </span>
+
+                            </span>
+
+                        </label>
+
+                    </fieldset>
+
+
+                    <div class="form-actions">
+
+                        <button type="button"
+                                class="btn"
+                                data-next="2">
+                            Continue →
+                        </button>
+
+                        <p class="small-text">
+                            Free registration. No payment required.
+                        </p>
+
+                    </div>
+
+                </section>
+
+
+
+                <!-- BOOKING STEP 2: Your details -->
+
+                <section class="booking-step"
+                         id="step-2"
+                         hidden>
+
+                    <h2>Tell us a little about yourself</h2>
+
+                    <p>
+                        Fields marked with * are required.
+                        Please use fictional details for this demonstration.
+                    </p>
+
+                    <form id="booking-form">
+
+                        <div class="form-grid">
+
+
+                            <!-- Full name -->
+
+                            <div class="form-group">
+
+                                <label for="full-name">
+                                    Full name *
+                                </label>
+
+                                <input type="text"
+                                       id="full-name"
+                                       placeholder="Enter your full name"
+                                       required>
+
+                            </div>
+
+
+                            <!-- Email -->
+
+                            <div class="form-group">
+
+                                <label for="email">
+                                    Email address *
+                                </label>
+
+                                <input type="email"
+                                       id="email"
+                                       placeholder="Enter your email"
+                                       required>
+
+                            </div>
+
+
+                            <!-- Phone number -->
+
+                            <div class="form-group">
+
+                                <label for="phone">
+                                    Phone number (optional)
+                                </label>
+
+                                <input type="tel"
+                                       id="phone"
+                                       placeholder="Enter phone number">
+
+                            </div>
+
+
+                            <!-- Number of participants -->
+
+                            <div class="form-group">
+
+                                <label for="participants">
+                                    Number of participants *
+                                </label>
+
+                                <select id="participants" required>
+
+                                    <option value="1">1 person</option>
+                                    <option value="2">2 people</option>
+                                    <option value="3">3 people</option>
+                                    <option value="4">4 people</option>
+                                    <option value="5">5 people</option>
+
+                                </select>
+
+                            </div>
+
+
+                            <!-- Accessibility requirements -->
+
+                            <div class="form-group full-width">
+
+                                <label for="access-requirements">
+                                    Access requirements (optional)
+                                </label>
+
+                                <textarea id="access-requirements"
+                                          rows="4"
+                                          placeholder="Tell us how we can support you"></textarea>
+
+                                <small>
+                                    Please use fictional information
+                                    and avoid sensitive medical details.
+                                </small>
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- Consent checkbox -->
+
+                        <label class="checkbox-row">
+
+                            <input type="checkbox"
+                                   id="booking-consent"
+                                   required>
+
+                            <span>
+                                I understand that this is a fictional
+                                university project and no real booking
+                                will be made.
+                            </span>
+
+                        </label>
+
+
+                        <!-- Step navigation buttons -->
+
+                        <div class="booking-actions">
+
+                            <button type="button"
+                                    class="btn btn-outline"
+                                    data-back="1">
+                                ← Back
+                            </button>
+
+                            <button type="submit" class="btn">
+                                Review booking →
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </section>
+
+
+
+                <!-- BOOKING STEP 3: Review booking -->
+
+                <section class="booking-step"
+                         id="step-3"
+                         hidden>
+
+                    <h2>Let's check everything</h2>
+
+                    <p>
+                        Review your details before confirming
+                        your demonstration booking.
+                    </p>
+
+                    <div class="review-card">
+
+                        <div class="section-heading">
+
+                            <h3>Your details</h3>
+
+                            <button type="button"
+                                    class="text-link"
+                                    data-back="2">
+                                Edit details
+                            </button>
+
+                        </div>
+
+                        <dl class="review-details">
+
+                            <dt>Full name</dt>
+                            <dd id="review-name">—</dd>
+
+                            <dt>Email address</dt>
+                            <dd id="review-email">—</dd>
+
+                            <dt>Phone number</dt>
+                            <dd id="review-phone">—</dd>
+
+                            <dt>Number of participants</dt>
+                            <dd id="review-participants">—</dd>
+
+                            <dt>Access requirements</dt>
+                            <dd id="review-access">—</dd>
+
+                        </dl>
+
+                    </div>
+
+
+                    <!-- Total cost -->
+
+                    <div class="total-cost">
+
+                        <strong>Total cost</strong>
+
+                        <strong>£0.00</strong>
+
+                    </div>
+
+                    <p class="small-text">
+                        This activity is completely free.
+                        No payment details are required.
+                    </p>
+
+
+                    <!-- Step navigation buttons -->
+
+                    <div class="booking-actions">
+
+                        <button type="button"
+                                class="btn btn-outline"
+                                data-back="2">
+                            ← Back
+                        </button>
+
+                        <button type="button"
+                                class="btn"
+                                id="confirm-booking">
+                            Confirm booking →
+                        </button>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+
+            <!-- 5. Activity summary sidebar -->
+
+            <aside class="activity-summary" id="activity-summary">
+
+                <img src="images/yoga.png"
+                     id="summary-image"
+                     alt="Selected community activity">
+
+                <div class="summary-content">
+
+                    <p class="eyebrow">YOUR ACTIVITY</p>
+
+                    <h3 id="summary-title">
+                        Gentle community yoga
+                    </h3>
+
+                    <div class="summary-details">
+
+                        <strong id="summary-date">
+                            Saturday 12 June 2027
+                        </strong>
+
+                        <p id="summary-time">
+                            10:00–11:00
+                        </p>
+
+                        <p id="summary-location">
+                            Riverside Community Centre
+                        </p>
+
+                        <p id="summary-access"
+                           class="access-text">
+                            Step-free access · Chair options
+                        </p>
+
+                    </div>
+
+                    <div class="summary-total">
+
+                        <span id="summary-participants">
+                            1 participant
+                        </span>
+
+                        <strong>Free</strong>
+
+                    </div>
+
+                </div>
+
+            </aside>
+
+        </div>
+
+
+
+        <!-- BOOKING STEP 4: Confirmation -->
+
+        <section class="booking-step confirmation-card"
+                 id="step-4"
+                 hidden>
+
+            <div class="success-icon" aria-hidden="true">
+                ✓
+            </div>
+
+            <p class="eyebrow">BOOKING DEMONSTRATION COMPLETE</p>
+
+            <h2>
+                You're all set,
+                <span id="confirmation-name">friend</span>!
+            </h2>
+
+            <p>
+                You've completed your activity registration.
+                Good things happen when we come together.
+            </p>
+
+
+            <!-- Confirmed activity information -->
+
+            <div class="confirmation-details">
+
+                <h3 id="confirmation-event">
+                    Gentle community yoga
+                </h3>
+
+                <strong id="confirmation-date">
+                    Saturday 12 June 2027
+                </strong>
+
+                <p id="confirmation-time">
+                    10:00–11:00
+                </p>
+
+                <p id="confirmation-location">
+                    Riverside Community Centre
+                </p>
+
+                <strong id="confirmation-participants">
+                    1 participant
+                </strong>
+
+                <p class="small-text">
+                    Total cost: £0.00
+                </p>
+
+            </div>
+
+            <p class="small-text">
+                This is a demonstration for a fictional university
+                project. No real booking has been made and no
+                confirmation email has been sent.
+            </p>
+
+
+            <!-- Return buttons -->
+
+            <div class="confirmation-actions">
+
+                <a href="events.html" class="btn">
+                    Explore more events →
+                </a>
+
+                <a href="index.html" class="btn btn-outline">
+                    Back to homepage
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <!-- 6. Booking footer -->
+
+    <footer class="booking-footer">
+
+        <div class="container">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h3>Need a little help?</h3>
+
+                    <p>
+                        We're here to help you find your next step.
+                    </p>
+
+                </div>
+
+                <a href="contact.html" class="text-link">
+                    Contact our team →
+                </a>
+
+            </div>
+
+            <p class="small-text">
+                © 2027 WellNest · Fictional university project.
+                All bookings are illustrative.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

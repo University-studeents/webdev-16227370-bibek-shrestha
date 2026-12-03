@@ -1,0 +1,434 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>WellNest | Contact</title>
+
+    <link rel="stylesheet" href="well.css">
+    <script src="well.js" defer></script>
+</head>
+
+<body>
+
+    <!-- 1. Top information bar -->
+
+    <div class="top-bar">
+        <span>A little support. A stronger community.</span>
+        <a href="contact.html">Need a hand? We're here to help</a>
+    </div>
+
+
+    <!-- 2. Navigation bar -->
+
+    <header class="navbar">
+
+        <a href="index.html" class="logo">♧ WellNest</a>
+
+        <button class="menu-toggle" type="button"
+                aria-label="Toggle navigation"
+                aria-expanded="false">☰</button>
+
+        <nav aria-label="Main navigation">
+
+            <a href="index.html">Home</a>
+            <a href="services.html">Our Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">Community News</a>
+
+            <a href="contact.html" class="active"
+               aria-current="page">Contact</a>
+
+        </nav>
+
+        <a href="events.html" class="btn">Find an activity</a>
+
+    </header>
+
+
+    <main>
+
+        <!-- 3. Page introduction -->
+
+        <section class="page-hero">
+
+            <div class="container">
+
+                <p class="breadcrumb">
+                    <a href="index.html">Home</a> / Contact
+                </p>
+
+                <h1>A friendly team, a little guidance</h1>
+
+                <p>
+                    Have a question, need some support or not sure
+                    where to start?<br>
+                    We'd love to hear from you.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. Contact information cards -->
+
+        <section class="section container">
+
+            <div class="card-grid">
+
+
+                <!-- Email support -->
+
+                <article class="contact-card">
+
+                    <div class="service-icon" aria-hidden="true">✉</div>
+
+                    <h3>Email us</h3>
+
+                    <strong>hello@wellnest.example</strong>
+
+                    <p>
+                        For general questions, information
+                        and community enquiries.
+                    </p>
+
+                    <p class="small-text">
+                        Illustrative email address
+                    </p>
+
+                </article>
+
+
+                <!-- Accessibility support -->
+
+                <article class="contact-card">
+
+                    <div class="service-icon" aria-hidden="true">♡</div>
+
+                    <h3>Accessibility support</h3>
+
+                    <strong>We're here to help</strong>
+
+                    <p>
+                        Let us know about any access requirements,
+                        communication preferences or booking support.
+                    </p>
+
+                    <a href="#contact-form" class="text-link">
+                        Get in touch →
+                    </a>
+
+                </article>
+
+
+                <!-- Urgent help -->
+
+                <article class="contact-card">
+
+                    <div class="service-icon" aria-hidden="true">+</div>
+
+                    <h3>Urgent help</h3>
+
+                    <p>
+                        If you or someone else is in immediate
+                        danger, call <a href="tel:999">999</a>.
+                    </p>
+
+                    <p>
+                        For urgent medical advice, call
+                        <a href="tel:111">111</a> or visit
+                        <a href="https://111.nhs.uk/">NHS 111 online</a>.
+                    </p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. Contact form -->
+
+        <section class="section container contact-layout">
+
+            <div class="form-card">
+
+                <h2>Send us a message</h2>
+
+                <p>
+                    Fill in the form below to try our contact experience.
+                    Fields marked with * are required.
+                </p>
+
+                <form id="contact-form"
+                      action="thank-you.html"
+                      method="get">
+
+                    <div class="form-grid">
+
+
+                        <!-- Full name -->
+
+                        <div class="form-group">
+
+                            <label for="contact-name">
+                                Full name *
+                            </label>
+
+                            <input type="text"
+                                   id="contact-name"
+                                   placeholder="Enter your full name"
+                                   autocomplete="name"
+                                   required>
+
+                        </div>
+
+
+                        <!-- Email address -->
+
+                        <div class="form-group">
+
+                            <label for="contact-email">
+                                Email address *
+                            </label>
+
+                            <input type="email"
+                                   id="contact-email"
+                                   placeholder="Enter your email address"
+                                   autocomplete="email"
+                                   required>
+
+                        </div>
+
+
+                        <!-- Enquiry topic -->
+
+                        <div class="form-group full-width">
+
+                            <label for="contact-topic">
+                                What can we help you with? *
+                            </label>
+
+                            <select id="contact-topic" required>
+
+                                <option value="">
+                                    Please select a topic
+                                </option>
+
+                                <option value="general">
+                                    General enquiry
+                                </option>
+
+                                <option value="services">
+                                    Our services
+                                </option>
+
+                                <option value="events">
+                                    Events and activities
+                                </option>
+
+                                <option value="booking">
+                                    Booking support
+                                </option>
+
+                                <option value="accessibility">
+                                    Accessibility support
+                                </option>
+
+                                <option value="feedback">
+                                    Feedback
+                                </option>
+
+                                <option value="other">
+                                    Other
+                                </option>
+
+                            </select>
+
+                        </div>
+
+
+                        <!-- Message -->
+
+                        <div class="form-group full-width">
+
+                            <label for="contact-message">
+                                Your message *
+                            </label>
+
+                            <textarea id="contact-message"
+                                      rows="6"
+                                      placeholder="How can we help you?"
+                                      required></textarea>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Consent checkbox -->
+
+                    <label class="checkbox-row">
+
+                        <input type="checkbox"
+                               id="contact-consent"
+                               required>
+
+                        <span>
+                            I understand that WellNest is a fictional
+                            university project and that this form
+                            does not send a real message.
+                        </span>
+
+                    </label>
+
+
+                    <!-- Submit button -->
+
+                    <div class="form-actions">
+
+                        <button type="submit" class="btn">
+                            Send message →
+                        </button>
+
+                        <p class="small-text">
+                            Demonstration only. Please do not enter
+                            real personal or sensitive information.
+                        </p>
+
+                    </div>
+
+                </form>
+
+            </div>
+
+
+            <!-- 6. Additional support -->
+
+            <aside class="support-card">
+
+                <p class="eyebrow">
+                    HERE FOR YOUR NEXT STEP
+                </p>
+
+                <h2>You don't have to figure it all out alone.</h2>
+
+                <p>
+                    Whether you're looking for a little support,
+                    a new activity or a way to meet people,
+                    there's a place for you in the community.
+                </p>
+
+                <a href="services.html" class="btn">
+                    Explore our services →
+                </a>
+
+                <p>
+                    Looking for something to do?
+                </p>
+
+                <a href="events.html" class="text-link">
+                    Discover upcoming events →
+                </a>
+
+            </aside>
+
+        </section>
+
+
+        <!-- 7. Privacy and accessibility -->
+
+        <section class="section container" id="privacy">
+
+            <details class="privacy-details">
+
+                <summary>Privacy &amp; accessibility</summary>
+
+                <p>
+                    WellNest is a fictional university website project.
+                    All services, events and community stories are
+                    provided for demonstration purposes.
+                </p>
+
+                <p>
+                    Contact and booking forms do not send messages
+                    or create real reservations. Please use fictional
+                    information when testing this website.
+                </p>
+
+                <p>
+                    This website aims to support accessibility through
+                    readable text, descriptive image alternatives,
+                    labelled forms and keyboard-friendly navigation.
+                </p>
+
+            </details>
+
+        </section>
+
+    </main>
+
+
+    <!-- 8. Footer section -->
+
+    <footer class="footer">
+
+        <div class="footer-grid">
+
+            <div>
+
+                <h2>WellNest</h2>
+
+                <p>
+                    Your community. Your wellbeing.<br>
+                    Your place to thrive.
+                </p>
+
+            </div>
+
+            <div>
+
+                <h3>Explore WellNest</h3>
+
+                <a href="services.html">Our Services</a>
+                <a href="events.html">Events</a>
+                <a href="news.html">Community News</a>
+
+            </div>
+
+            <div>
+
+                <h3>Let's connect</h3>
+
+                <p>hello@wellnest.example</p>
+
+                <a href="contact.html">
+                    Contact &amp; accessibility support →
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2027 WellNest · Fictional university project.
+                Events and stories are illustrative.
+            </p>
+
+            <a href="contact.html#privacy">
+                Privacy &amp; accessibility
+            </a>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>
